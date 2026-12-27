@@ -1,0 +1,16 @@
+[36mINFO[0m[2026-03-13 18:29:16] reading config file: data\config.json        
+[36mINFO[0m[2026-03-13 18:29:16] load config from env with prefix: ALIST_     
+[36mINFO[0m[2026-03-13 18:29:16] init logrus...                               
+[33mWARN[0m[2026-03-13 18:29:16] init tool aria2 failed: failed get aria2 version: Post "http://localhost:6800/jsonrpc": dial tcp [::1]:6800: connectex: No connection could be made because the target machine actively refused it. 
+[36mINFO[0m[2026-03-13 18:29:16] init tool SimpleHttp success: ok             
+[36mINFO[0m[2026-03-13 18:29:16] init tool PikPak success: ok                 
+[33mWARN[0m[2026-03-13 18:29:16] init tool qBittorrent failed: Post "http://localhost:8080/api/v2/auth/login": dial tcp [::1]:8080: connectex: No connection could be made because the target machine actively refused it. 
+[36mINFO[0m[2026-03-13 18:29:16] init tool Thunder success: ok                
+[33mWARN[0m[2026-03-13 18:29:16] init tool Transmission failed: failed get transmission version: can't get session values: 'session-get' rpc method failed: failed to execute HTTP request: Post "http://localhost:9091/transmission/rpc": dial tcp [::1]:9091: connectex: No connection could be made because the target machine actively refused it. 
+[36mINFO[0m[2026-03-13 18:29:16] init tool 115 Cloud success: ok              
+[36mINFO[0m[2026-03-13 18:29:16] start HTTP server @ 0.0.0.0:5244             
+[36mINFO[0m[2026-03-13 18:29:18] success load storage: [/terabox], driver: [Terabox], order: [0] 
+2026/03/13 19:26:12.509667 WARN RESTY Get "https://www.terabox.com/api/list?app_id=250528&channel=dubox&clienttype=0&dir=%2F%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B%2F%D0%A3%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%94%D0%B0%D0%BD%D0%BD%D1%8B%D1%85%2FMobiKin+Eraser+for+Android&jsToken=&num=100&page=1&web=1": dial tcp 210.232.36.156:443: connectex: An attempt was made to access a socket in a way forbidden by its access permissions., Attempt 1
+2026/03/13 19:26:24.656287 WARN RESTY Get "https://www.terabox.com/api/list?app_id=250528&channel=dubox&clienttype=0&dir=%2F%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B%2F%D0%A3%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%94%D0%B0%D0%BD%D0%BD%D1%8B%D1%85%2FMobiKin+Eraser+for+Android&jsToken=&num=100&page=1&web=1": dial tcp: lookup www.terabox.com: no such host, Attempt 2
+[36mINFO[0m[2026-03-13 22:20:02] Shutdown server...                           
+[36mINFO[0m[2026-03-13 22:20:02] Server exit                                  
